@@ -1,0 +1,6 @@
+{
+  "name": "DayChef: Meal Planner",
+  "description": "A beautiful and responsive meal planner & grocery to-do list that matches your budget, time, dietary restrictions, and energy level.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
